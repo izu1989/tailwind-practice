@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+ @theme {
+    --color-mag-col: #be398d;
+    --color-pri-col: #f6f6f6;
+    --animate-turn: rotate 3s ease-in-out 2s infinte;
+
+}
+
+.do-animate {
+    animation:  rotate 3s ease-in-out 2s infinte;
+}
